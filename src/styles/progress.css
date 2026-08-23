@@ -1,0 +1,4 @@
+.progress-page { padding: 2rem 1rem; max-width: 500px; margin: 0 auto; }
+.progress-page__overall { font-size: 1.1rem; font-weight: 700; margin-bottom: 1.5rem; }
+.progress-page__mock { margin-top: 1.5rem; padding: 1rem; background-color: #f9fafb; border-radius: 8px; }
+.progress-page__mock p { margin: 0.25rem 0; }

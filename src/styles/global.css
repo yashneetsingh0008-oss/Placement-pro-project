@@ -1,0 +1,43 @@
+.footer { text-align: center; padding: 1rem; background-color: #1e3a8a; color: #fff; margin-top: 2rem; }
+h1, h2, h3 { line-height: 1.2; }
+
+.badge { font-size: 0.75rem; padding: 0.2rem 0.5rem; border-radius: 999px; color: #fff; }
+.badge--easy { background-color: #16a34a; }
+.badge--medium { background-color: #d97706; }
+.badge--hard { background-color: #dc2626; }
+
+.score-summary {
+  background-color: #eef2ff;
+  color: #1e3a8a;
+  text-align: center;
+  padding: 0.5rem;
+  font-weight: 600;
+}
+
+.not-found { padding: 2rem 1rem; text-align: center; }
+.not-found a { color: #1e3a8a; font-weight: 600; }
+
+/* Accessibility: skip link, visible only on keyboard focus */
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background-color: #1e3a8a;
+  color: #fff;
+  padding: 0.5rem 1rem;
+  z-index: 100;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  top: 0;
+}
+
+/* Accessibility: consistent, visible focus outline for keyboard users */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid #f59e0b;
+  outline-offset: 2px;
+}

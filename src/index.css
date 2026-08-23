@@ -1,0 +1,29 @@
+/* src/index.css */
+
+/* Reset — Box Model basics */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  color: #1a1a1a;
+}
+
+/* Mobile-first base */
+.app {
+  width: 100%;
+  padding: 1rem;
+}
+
+/* Expand for tablet/desktop */
+@media (min-width: 768px) {
+  .app {
+    padding: 2rem;
+    max-width: 960px;
+    margin: 0 auto;
+  }
+}

@@ -1,0 +1,13 @@
+.companies { padding: 2rem 1rem; }
+.companies__grid { display: grid; grid-template-columns: 1fr; gap: 1rem; margin-top: 1rem; }
+.company-card-link { text-decoration: none; color: inherit; display: block; }
+.company-card { display: flex; flex-direction: column; align-items: flex-start; gap: 0.5rem; padding: 1rem; border: 1px solid #e5e7eb; border-radius: 8px; background-color: #fff; }
+.company-card-link:hover .company-card { border-color: #1e3a8a; }
+.company-detail-page { padding: 2rem 1rem; }
+.back-link { display: inline-block; margin-bottom: 1rem; color: #1e3a8a; font-weight: 600; text-decoration: none; }
+.company-detail { margin-top: 1rem; padding: 1rem; border: 1px solid #e5e7eb; border-radius: 8px; background-color: #f9fafb; }
+.company-detail p { margin: 0.5rem 0; }
+
+@media (min-width: 768px) {
+  .companies__grid { grid-template-columns: repeat(3, 1fr); }
+}

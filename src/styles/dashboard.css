@@ -1,0 +1,7 @@
+.dashboard { padding: 2rem 1rem; }
+.dashboard__progress { margin: 1.5rem 0; }
+.dashboard__recent, .dashboard__recommended { margin-bottom: 1.5rem; }
+.dashboard__recent ul, .dashboard__recommended ul { list-style: none; margin-top: 0.5rem; }
+.dashboard__recent li { padding: 0.25rem 0; }
+.dashboard__recommended a { color: #1e3a8a; font-weight: 600; }
+.dashboard__link { display: inline-block; margin-top: 1rem; color: #1e3a8a; font-weight: 600; }

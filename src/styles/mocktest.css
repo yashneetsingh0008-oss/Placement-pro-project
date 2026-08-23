@@ -1,0 +1,13 @@
+.mock-test { padding: 2rem 1rem; }
+.mock-test__header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem; }
+.mock-test__timer { font-weight: 700; color: #dc2626; }
+.mock-test__meta { color: #6b7280; margin: 0.5rem 0 1rem; }
+.mock-test__nav { display: flex; justify-content: space-between; margin-top: 1rem; }
+.mock-test__palette { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.5rem; }
+.palette-item { width: 36px; height: 36px; border: 1px solid #d1d5db; border-radius: 4px; background-color: #fff; cursor: pointer; }
+.palette-item.active { border-color: #1e3a8a; border-width: 2px; }
+.palette-item.answered { background-color: #dcfce7; }
+
+.mock-test-results { padding: 2rem 1rem; text-align: center; }
+.mock-test-results .result { font-size: 1.25rem; margin: 1rem 0 0.25rem; }
+.mock-test-results__date { color: #6b7280; font-size: 0.9rem; margin-bottom: 1rem; }

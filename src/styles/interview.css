@@ -1,0 +1,5 @@
+.interview { padding: 2rem 1rem; }
+.interview-list { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; margin-top: 1rem; }
+.interview-item { width: 100%; text-align: left; padding: 0.75rem 1rem; border: 1px solid #d1d5db; border-radius: 4px; background-color: #fff; cursor: pointer; font-weight: 500; }
+.interview-item:hover { border-color: #1e3a8a; }
+.interview-item__tip { margin-top: 0.5rem; padding: 0.75rem; background-color: #f9fafb; border-radius: 4px; }
